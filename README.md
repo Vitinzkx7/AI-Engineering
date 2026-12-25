@@ -31,8 +31,6 @@ with practical engineering.
 - `books/` - Studies and implementations based on books.
 - `projects/` - Independent technical projects.
 - `research/` - Scientific research and experiments.
-- `resources/` - Technical references and learning materials.
-- `scripts/` - Reusable scripts and utilities.
 
 ## Technologies
 
